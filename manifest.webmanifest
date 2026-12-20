@@ -1,0 +1,11 @@
+{
+  "name": "Vértice — comércio que movimenta",
+  "short_name": "Vértice",
+  "description": "Vitrine de produtos digitais, serviços e comércio local.",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#101626",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

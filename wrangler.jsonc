@@ -1,0 +1,33 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "vertice-plataforma",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-20",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "vertice-db",
+      "database_id": "00000000-0000-4000-8000-000000000001"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "FILES",
+      "bucket_name": "vertice-files"
+    }
+  ],
+  "vars": {
+    "PLATFORM_FEE_BPS": "800",
+    "MAX_UPLOAD_MB": "20",
+    "BOOST_PRICE_CENTS": "990",
+    "BOOST_DAYS": "7",
+    "MP_TEST_MODE": "false",
+    "MP_PKCE_ENABLED": "false"
+  }
+}

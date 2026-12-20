@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101626">
+  <meta name="description" content="Vértice conecta produtos digitais, serviços e comércio local. Publique, venda e acompanhe oportunidades reais.">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <title>Vértice — comércio que movimenta</title>
+</head>
+<body>
+  <div class="announcement"><span class="pulse"></span> Uma vitrine para negócios digitais e oportunidades reais</div>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Vértice início"><span class="brand-mark">V</span><span>vértice<span class="brand-dot">.</span></span></a>
+    <nav class="desktop-nav" aria-label="Navegação principal">
+      <a href="#explorar">Explorar</a><a href="#como-funciona">Como funciona</a><a href="#vendedores">Para vendedores</a>
+    </nav>
+    <div class="top-actions"><button class="btn btn-quiet" id="loginBtn">Entrar</button><button class="btn btn-primary btn-small" id="openSellerBtn">Começar a vender <span>↗</span></button><button class="icon-btn mobile-menu" id="mobileMenu" aria-label="Abrir menu">☰</button></div>
+  </header>
+  <main>
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> COMÉRCIO DIGITAL + LOCAL</div>
+        <h1>Faça suas ideias<br>chegarem <em>mais longe.</em></h1>
+        <p class="hero-text">Um lugar para vender o que você criou, oferecer o que sabe fazer e encontrar produtos e serviços de pessoas reais.</p>
+        <div class="hero-actions"><a class="btn btn-primary btn-large" href="#explorar">Explorar ofertas <span>↗</span></a><button class="btn btn-outline btn-large" id="heroSellBtn">Quero vender</button></div>
+        <div class="hero-proof"><div class="proof-avatars"><span>✓</span></div><span>Produtos digitais, serviços e comércio local<br><strong>com pedidos acompanhados.</strong></span></div>
+      </div>
+      <div class="hero-art" aria-label="Ilustração abstrata de comércio conectado">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="orb orb-main"><span>V</span></div>
+        <div class="float-card float-card-one"><span class="mini-icon mint">↗</span><div><b>Fluxo de venda</b><small>Confirmação pelo provedor</small></div></div>
+        <div class="float-card float-card-two"><span class="mini-icon lilac">⌂</span><div><b>Negócio local</b><small>Uma nova oportunidade</small></div></div>
+        <div class="float-card float-card-three"><span class="mini-icon amber">✦</span><div><b>Produto digital</b><small>Entrega automática</small></div></div>
+        <div class="hero-caption">IDEIAS QUE VIRAM NEGÓCIOS.</div>
+      </div>
+    </section>
+
+    <section class="value-strip wrap" id="como-funciona">
+      <div><span class="value-icon">01</span><div><b>Venda o que é seu</b><small>Arquivos, produtos e serviços.</small></div></div>
+      <div><span class="value-icon">02</span><div><b>Conecte-se ao mercado</b><small>Alcance clientes além do seu bairro.</small></div></div>
+      <div><span class="value-icon">03</span><div><b>Acompanhe resultados</b><small>Pedidos confirmados e contatos separados.</small></div></div>
+    </section>
+
+    <section class="market-section wrap" id="explorar">
+      <div class="section-head"><div><div class="eyebrow"><span class="eyebrow-line"></span> VITRINE ABERTA</div><h2>O que está <em>em movimento.</em></h2><p>Descubra ofertas e oportunidades publicadas por vendedores.</p></div><button class="text-link" id="refreshBtn">Atualizar vitrine ↻</button></div>
+      <div class="market-controls">
+        <div class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Buscar produto, serviço ou cidade..." aria-label="Buscar"></div>
+        <div class="filter-pills" role="group" aria-label="Filtrar ofertas"><button class="filter active" data-kind="all">Tudo</button><button class="filter" data-kind="digital">Digital</button><button class="filter" data-kind="local">Local e serviços</button></div>
+      </div>
+      <div class="market-status" id="marketStatus">Carregando ofertas...</div>
+      <div class="product-grid" id="productGrid"></div>
+      <div class="empty-state hidden" id="emptyState"><div class="empty-symbol">⌕</div><h3>Nenhuma oferta por aqui ainda.</h3><p>Experimente outra busca ou publique a primeira oferta.</p><button class="btn btn-outline" id="emptySellBtn">Publicar uma oferta</button></div>
+    </section>
+
+    <section class="seller-band" id="vendedores">
+      <div class="wrap seller-band-inner"><div><div class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> SEU NEGÓCIO TEM ESPAÇO</div><h2>Você cria.<br><em>A Vértice conecta.</em></h2><p>Publique uma oferta, conecte seu Mercado Pago para receber pagamentos e acompanhe vendas e pedidos de orçamento em um único painel.</p><button class="btn btn-light btn-large" id="bandSellBtn">Abrir meu espaço de vendas <span>↗</span></button></div><div class="seller-panel-art"><div class="panel-top"><span>PAINEL DE GESTÃO</span><span class="panel-live">OFERTAS · PEDIDOS · CONTATOS</span></div><div class="panel-big-number">Seu próximo cliente<span> começa aqui.</span></div><div class="panel-mini-grid"><div><small>VITRINE</small><b>Produtos</b></div><div><small>RELACIONAMENTO</small><b>Contatos</b></div><div><small>RESULTADOS</small><b>Pedidos</b></div></div><div class="panel-line"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div></div>
+    </section>
+
+    <section class="principles wrap"><div class="principle-title"><div class="eyebrow"><span class="eyebrow-line"></span> UM COMÉRCIO MAIS CLARO</div><h2>Negócios reais.<br><em>Informação transparente.</em></h2></div><div class="principle-cards"><article><span>↗</span><h3>Pagamento com confirmação</h3><p>O pedido só aparece como venda paga após confirmação do provedor de pagamento.</p></article><article><span>⌂</span><h3>Venda perto de você</h3><p>Serviços e produtos locais podem receber pedidos de contato direto, sem fingir que um lead é uma venda.</p></article><article><span>◎</span><h3>Comissão às claras</h3><p>Quando habilitada, a comissão da plataforma é calculada antes do checkout e informada ao vendedor.</p></article></div></section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><a class="brand brand-footer" href="/"><span class="brand-mark">V</span><span>vértice<span class="brand-dot">.</span></span></a><span>Comércio que movimenta.</span><div><a href="/termos.html">Termos</a><a href="/privacidade.html">Privacidade</a><a href="mailto:suporte@seudominio.com">Contato</a></div></div><div class="wrap footer-bottom">© <span id="year"></span> Vértice. Uma plataforma independente.</div></footer>
+
+  <div class="modal-backdrop hidden" id="modalBackdrop" role="presentation">
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="Fechar">×</button><div id="modalContent"></div></section>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js" defer></script>
+</body>
+</html>
